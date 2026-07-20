@@ -1,0 +1,42 @@
+Remote Work Policy - Aster Analytics Pvt. Ltd.
+
+Effective Date: January 1, 2026
+
+1. Eligibility
+All full-time employees who have completed their probation period (90
+days from date of joining) are eligible to apply for remote work
+arrangements. Interns and contract employees are not eligible unless
+explicitly approved by the department head.
+
+2. Work Hours
+Remote employees are expected to be available during core collaboration
+hours of 10:00 AM to 4:00 PM IST, Monday through Friday. Outside of core
+hours, employees may adjust their schedule as long as they complete
+their contracted 8 hours per day.
+
+3. Equipment
+The company provides a laptop and a one-time home-office setup allowance
+of INR 15,000, which can be used for a monitor, chair, or desk. Employees
+are responsible for maintaining a stable internet connection of at least
+50 Mbps.
+
+4. Communication Expectations
+Remote employees must keep their status updated on the internal chat
+tool and respond to messages within 2 hours during working hours. Weekly
+one-on-one check-ins with the reporting manager are mandatory.
+
+5. In-Office Requirements
+Employees on remote work arrangements are required to attend the office
+at least 4 days per month for team syncs, planning sessions, or
+client-facing meetings, as scheduled by their manager.
+
+6. Data Security
+Remote employees must use the company VPN when accessing internal
+systems and must not save client data to personal devices or personal
+cloud storage. Any lost or stolen work devices must be reported to IT
+within 24 hours.
+
+7. Review and Termination of Arrangement
+Remote work arrangements are reviewed every 6 months. The company
+reserves the right to revoke a remote work arrangement if performance
+standards are not met or if business needs change.

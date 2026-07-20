@@ -1,0 +1,41 @@
+New Employee Onboarding Guide - Aster Analytics Pvt. Ltd.
+
+Week 1: Setup and Orientation
+New hires receive their laptop and access credentials on day one from
+the IT team. HR conducts a half-day orientation covering company
+history, values, and benefits enrollment. Employees must complete
+mandatory compliance training (data privacy, code of conduct, and
+workplace safety) within the first 5 working days.
+
+Week 2: Role-Specific Training
+Each new hire is paired with a buddy from their team who helps them
+navigate internal tools, coding standards (for technical roles), and
+team workflows. Managers are expected to assign a small starter project
+by the end of week 2 to help the new hire build confidence and
+familiarity with real systems.
+
+Probation Period
+All new employees undergo a 90-day probation period. During this time,
+managers conduct informal check-ins at the 30-day and 60-day marks, and
+a formal probation review at day 90. Based on this review, employment is
+either confirmed, extended by 30 days, or in rare cases, terminated.
+
+Benefits Enrollment
+Employees must enroll in health insurance and provident fund within the
+first 15 days of joining. Failure to enroll within this window means
+employees must wait until the next open enrollment period, typically in
+April.
+
+Performance Reviews
+Formal performance reviews happen twice a year, in April and October.
+Reviews are based on a combination of self-assessment, manager
+assessment, and peer feedback for cross-functional roles. Salary
+revisions, when applicable, are typically communicated within 30 days
+of the April review cycle.
+
+IT Support
+For any technical issues, employees can raise a ticket through the
+internal helpdesk portal or email it-support@asteranalytics.example.
+Standard response time for non-urgent tickets is 1 business day; urgent
+issues (e.g., inability to log in) are addressed within 2 hours during
+business hours.

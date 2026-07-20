@@ -1,0 +1,17 @@
+# Environment / secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Generated vector index (rebuild with: python -m chatbot.cli ingest)
+index_store/
+
+# OS
+.DS_Store
+Thumbs.db
